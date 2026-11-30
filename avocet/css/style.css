@@ -1,0 +1,527 @@
+/* AVOCET QHSE Consulting - styles personnalisés */
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f4f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5cdd8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa5b6;
+}
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+/* --- Apparition au défilement (classes ajoutées par main.js) --- */
+.reveal.reveal {
+  opacity: 0;
+  translate: 0 36px;
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    translate 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+  transition-delay: var(--delay, 0ms);
+  will-change: opacity, translate;
+}
+.reveal-left.reveal {
+  translate: -48px 0;
+}
+.reveal-right.reveal {
+  translate: 48px 0;
+}
+.reveal-zoom.reveal {
+  translate: 0 20px;
+  scale: 0.94;
+  transition-property:
+    opacity, translate, scale, box-shadow, background-color, border-color,
+    transform;
+}
+.reveal.reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+}
+
+/* --- Entrée du hero (simple fondu + montée, sans flou) --- */
+@keyframes heroIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-in {
+  animation: heroIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+/* --- Hero : lisibilité du texte à gauche --- */
+main > section:first-of-type img {
+  animation: heroZoom 18s ease-in-out infinite alternate !important; /* remplace le pulse qui faisait clignoter le fond */
+}
+@keyframes heroZoom {
+  from {
+    transform: scale(1.05);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+main > section:first-of-type div.absolute.inset-0.bg-gradient-to-r {
+  background-image: linear-gradient(
+    90deg,
+    rgba(2, 6, 23, 0.94) 0%,
+    rgba(2, 6, 23, 0.82) 50%,
+    rgba(2, 6, 23, 0.35) 100%
+  ) !important;
+}
+main > section:first-of-type .lg\:col-span-8 h1,
+main > section:first-of-type .lg\:col-span-8 p {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+main > section:first-of-type .lg\:col-span-8 p {
+  color: #f1f5f9;
+}
+
+/* --- Carte flottante du hero --- */
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+.floaty {
+  animation: floaty 6s ease-in-out infinite;
+}
+
+/* --- Bouton principal : halo pulsé --- */
+@keyframes halo {
+  0% {
+    box-shadow: 0 0 0 0 rgba(254, 107, 0, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(254, 107, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(254, 107, 0, 0);
+  }
+}
+.cta-halo {
+  animation: halo 2.4s ease-out infinite;
+}
+
+/* --- Reflet qui traverse les boutons --- */
+.shine {
+  position: relative;
+  overflow: hidden;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: shine 4s ease-in-out infinite;
+}
+@keyframes shine {
+  0%,
+  60% {
+    left: -75%;
+  }
+  100% {
+    left: 130%;
+  }
+}
+
+/* --- Menu : soulignement animé + ombre au scroll --- */
+header nav a {
+  position: relative;
+}
+header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: #fe6b00;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+header nav a:hover::after,
+header nav a.is-active::after {
+  transform: scaleX(1);
+}
+header nav a.is-active {
+  color: #fe6b00;
+}
+header.is-scrolled {
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.25);
+}
+
+/* --- Barre de progression de lecture --- */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, #fe6b00, #fbbf24);
+  z-index: 100;
+}
+
+/* --- Bouton retour en haut --- */
+#back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  border: 0;
+  background: #fe6b00;
+  color: #fff;
+  box-shadow: 0 10px 25px -8px rgba(254, 107, 0, 0.6);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 16px;
+  transition:
+    opacity 0.3s ease,
+    translate 0.3s ease,
+    visibility 0.3s,
+    background-color 0.2s;
+  z-index: 60;
+}
+#back-to-top.is-shown {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+}
+#back-to-top:hover {
+  background: #e55a00;
+}
+
+/* --- Icônes : petit rebond au survol des cartes --- */
+.group:hover > div > div:first-child .material-symbols-outlined {
+  animation: wiggle 0.6s ease;
+}
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(-12deg);
+  }
+  75% {
+    transform: rotate(12deg);
+  }
+}
+
+/* --- Accessibilité : réduire les animations --- */
+@media (prefers-reduced-motion: reduce) {
+  .reveal.reveal,
+  .hero-in {
+    opacity: 1 !important;
+    translate: none !important;
+    scale: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .floaty,
+  .cta-halo,
+  .shine::after {
+    animation: none !important;
+  }
+}
+
+/* --- Correctif : les mots en dégradé (texte transparent) ne doivent pas avoir d'ombre --- */
+main > section:first-of-type .lg\:col-span-8 h1 span {
+  text-shadow: none !important;
+}
+
+/* =========================================================
+   EFFETS AU SURVOL (souris uniquement)
+   ========================================================= */
+
+/* Transitions de base (spécificité nulle pour ne pas gêner les animations d'apparition) */
+:where(
+  #qui-sommes-nous .grid > div,
+  #methodologie .grid > div,
+  section.bg-slate-50 .space-y-4 > div,
+  section.relative.z-20 .grid > div,
+  #diagnostic .lg\:col-span-5 .space-y-6 > div,
+  #secteurs .grid > div,
+  #nos-domaines-qhse .grid > div,
+  #services .grid > div,
+  footer li a,
+  footer li,
+  header a > div
+) {
+  transition:
+    translate 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+@media (hover: hover) {
+  /* --- Logo : l'icône pivote --- */
+  header a.group:hover > div:first-child {
+    transform: rotate(-8deg) scale(1.08);
+  }
+
+  /* --- Cartes "principes" (Qui sommes-nous) --- */
+  #qui-sommes-nous .grid > div:hover {
+    translate: 0 -6px;
+    border-color: #fe6b00;
+    box-shadow: 0 14px 28px -12px rgba(254, 107, 0, 0.35);
+  }
+  #qui-sommes-nous .grid > div:hover .material-symbols-outlined {
+    color: #e55a00;
+    transform: scale(1.2);
+  }
+  #qui-sommes-nous .grid > div .material-symbols-outlined {
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+
+  /* --- Photo : zoom doux --- */
+  #qui-sommes-nous img {
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #qui-sommes-nous .rounded-3xl:hover img {
+    transform: scale(1.06);
+  }
+
+  /* --- Piliers QHSE : barre orange en haut + icône --- */
+  #nos-domaines-qhse .grid > div {
+    position: relative;
+    overflow: hidden;
+  }
+  #nos-domaines-qhse .grid > div::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #fe6b00, #fbbf24);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+  #nos-domaines-qhse .grid > div:hover::before {
+    transform: scaleX(1);
+  }
+  #nos-domaines-qhse .grid > div:hover {
+    border-color: #fed7aa;
+  }
+  #nos-domaines-qhse .grid > div:hover li {
+    color: #0f172a;
+  }
+  #nos-domaines-qhse .grid > div li {
+    transition:
+      color 0.2s ease,
+      translate 0.2s ease;
+  }
+  #nos-domaines-qhse .grid > div li:hover {
+    translate: 4px 0;
+  }
+
+  /* --- Pôles de services --- */
+  #services .grid > div:hover {
+    translate: 0 -8px;
+    border-color: #fe6b00;
+    box-shadow: 0 22px 40px -18px rgba(15, 23, 42, 0.25);
+  }
+  #services .grid > div:hover > div:first-child > div:first-child {
+    background-color: #fe6b00;
+    color: #fff;
+    transform: rotate(-6deg) scale(1.08);
+  }
+  #services .grid > div > div:first-child > div:first-child {
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+  #services .grid > div ul li {
+    transition: translate 0.25s ease;
+  }
+  #services .grid > div ul li:hover {
+    translate: 6px 0;
+  }
+  #services .grid > div a .material-symbols-outlined {
+    transition: translate 0.25s ease;
+  }
+  #services .grid > div a:hover .material-symbols-outlined {
+    translate: 6px 0;
+  }
+
+  /* --- Méthodologie --- */
+  #methodologie .grid > div:hover {
+    translate: 0 -8px;
+    border-color: #fe6b00;
+    box-shadow: 0 18px 32px -14px rgba(254, 107, 0, 0.35);
+  }
+  #methodologie .grid > div:hover .font-display.font-extrabold {
+    transform: scale(1.15);
+    transform-origin: left;
+  }
+  #methodologie .grid > div .font-display.font-extrabold {
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+  #methodologie .grid > div:hover .material-symbols-outlined {
+    color: #fe6b00;
+  }
+
+  /* --- Secteurs : l'icône devient orange --- */
+  #secteurs .grid > div:hover {
+    translate: 0 -6px;
+    box-shadow: 0 14px 26px -14px rgba(15, 23, 42, 0.3);
+  }
+  #secteurs .grid > div:hover > div:first-child {
+    background-color: #fe6b00;
+    color: #fff;
+    transform: scale(1.12) rotate(-5deg);
+  }
+  #secteurs .grid > div > div:first-child {
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  /* --- Pourquoi nous choisir --- */
+  section.bg-slate-50 .space-y-4 > div:hover {
+    translate: 8px 0;
+    border-color: #fe6b00;
+    box-shadow: 0 14px 28px -14px rgba(15, 23, 42, 0.25);
+  }
+
+  /* --- Bandeau de chiffres --- */
+  section.relative.z-20 .grid > div:hover {
+    translate: 0 -4px;
+  }
+
+  /* --- Hero : badges de référentiels + carte --- */
+  main > section:first-of-type .rounded-lg:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+  main > section:first-of-type .rounded-lg {
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease;
+  }
+
+  /* --- Boutons : flèche qui avance, appui --- */
+  a[href="#diagnostic"] .material-symbols-outlined {
+    transition: translate 0.25s ease;
+  }
+  a[href="#diagnostic"]:hover .material-symbols-outlined {
+    translate: 4px 0;
+  }
+  a[href="#diagnostic"]:active,
+  #contactForm button:active {
+    transform: translateY(0) scale(0.98);
+  }
+
+  /* --- Formulaire : survol des champs --- */
+  #contactForm input:not([type="checkbox"]):hover,
+  #contactForm select:hover,
+  #contactForm textarea:hover {
+    border-color: #fdba74;
+    background-color: #fff;
+  }
+
+  /* --- Bloc contact + WhatsApp --- */
+  #diagnostic .lg\:col-span-5 .space-y-6 > div:hover {
+    translate: 6px 0;
+  }
+  #diagnostic
+    .lg\:col-span-5
+    .space-y-6
+    > div:hover
+    .material-symbols-outlined {
+    color: #fff;
+  }
+  #diagnostic .lg\:col-span-5 .space-y-6 > div:hover > div:first-child {
+    background-color: #fe6b00;
+    color: #fff;
+  }
+  #diagnostic a[href*="wa.me"] {
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background-color 0.25s ease;
+  }
+  #diagnostic a[href*="wa.me"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px -8px rgba(16, 185, 129, 0.6);
+  }
+
+  /* --- Pied de page --- */
+  footer li a:hover {
+    color: #fe6b00;
+    translate: 6px 0;
+    display: inline-block;
+  }
+  footer li.flex:hover {
+    color: #fff;
+    translate: 4px 0;
+  }
+  footer a:hover {
+    color: #fe6b00;
+  }
+  footer .text-xs a {
+    transition: color 0.2s ease;
+  }
+}
