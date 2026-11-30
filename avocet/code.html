@@ -1,0 +1,1150 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
+<title>AVOCET QHSE Consulting - Cabinet d'Audit, Conseil et Formation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f4f8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c5cdd8;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9aa5b6;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0d1c32",
+            "secondary-container": "#fe6b00",
+            "secondary": "#e55a00",
+            "tertiary": "#009668",
+            "tertiary-fixed": "#4edea3",
+            "background": "#f8fafc",
+            "surface": "#ffffff",
+            "surface-dim": "#f1f5f9",
+            "surface-container-low": "#f8fafc",
+            "on-surface": "#0f172a",
+            "on-surface-variant": "#475569",
+            "border-subtle": "#e2e8f0"
+          },
+          fontFamily: {
+            sans: ['"Inter"', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-background font-sans text-on-surface antialiased selection:bg-secondary-container selection:text-white">
+<!-- TOPBAR PRE-HEADER -->
+<div class="bg-slate-950 text-slate-300 text-xs py-2.5 border-b border-slate-800/80 hidden md:block">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+<div class="flex items-center gap-6">
+<span class="flex items-center gap-2 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">phone_in_talk</span>
+          +237 696 559 029 / +237 688 597 960
+        </span>
+<span class="flex items-center gap-2 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">mail</span>
+          njoyaahmed272@gmail.com
+        </span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">location_on</span>
+          Bastos, Yaoundé — Cameroun
+        </span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2.5 py-0.5 rounded-full bg-slate-800/90 text-[11px] font-medium tracking-wide uppercase text-slate-200 border border-slate-700">
+          Agrément &amp; Partenariat CMCS SARL
+        </span>
+<span class="text-tertiary-fixed flex items-center gap-1.5 font-semibold text-[11px]">
+<span class="material-symbols-outlined text-[15px]">verified</span>
+          Normes Internationales ISO
+        </span>
+</div>
+</div>
+</div>
+<!-- NAVIGATION BAR -->
+<header class="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/70 transition-all">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
+<!-- Logo Branding -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-slate-900 to-slate-800 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl text-secondary-container">shield_with_house</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-display font-extrabold text-2xl tracking-tight text-slate-900">AVOCET</span>
+<span class="px-2 py-0.5 bg-secondary-container text-white text-[11px] font-bold uppercase rounded-md tracking-wider">QHSE</span>
+</div>
+<span class="text-[10px] tracking-widest uppercase text-slate-500 font-semibold">Consulting &amp; Ingénierie</span>
+</div>
+</a>
+<!-- Main Navigation Menu -->
+<nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-slate-600">
+<a class="text-secondary-container font-semibold transition-colors" href="#">Accueil</a>
+<a class="hover:text-slate-900 transition-colors" href="#qui-sommes-nous">Qui sommes-nous</a>
+<a class="hover:text-slate-900 transition-colors" href="#nos-domaines-qhse">Domaines QHSE</a>
+<a class="hover:text-slate-900 transition-colors" href="#services">Services</a>
+<a class="hover:text-slate-900 transition-colors" href="#methodologie">Méthodologie</a>
+<a class="hover:text-slate-900 transition-colors" href="#secteurs">Secteurs</a>
+</nav>
+<!-- Action Button -->
+<div class="flex items-center gap-4">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-secondary-container hover:bg-secondary text-white text-sm font-semibold shadow-md shadow-orange-500/20 hover:shadow-orange-500/30 transition-all duration-200 transform hover:-translate-y-0.5" href="#diagnostic">
+<span class="">Demander un diagnostic</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</header>
+<main class="w-full">
+<!-- 1. HERO SECTION (IMMERSIVE AVEC IMAGE ARRIÈRE-PLAN & DÉGRADÉ HAUT DE GAMME) -->
+<section class="relative min-h-[660px] lg:min-h-[740px] flex items-center justify-center overflow-hidden bg-slate-900 text-white"><div class="absolute inset-0 z-0"><img alt="Bright modern corporate industrial facility with engineers in daylight" class="w-full h-full object-cover object-center scale-105 transform motion-safe:animate-[pulse_10s_ease-in-out_infinite]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnzf6oL4C5d5HIu206qvlc2DXMCu5Ei43ItLHv1HKy4NPr_giyDwKo2C7P57HGFZD4fqrbx6TCucg1_oOnetx5YTh_Fz_5IigV9il6xeVMfFKG_qg304BEK7RvZuiOLIeTi2zWhlFzGJAom4kaL7_yKNF4M0L8eEcR2Lw_lW701RpF0cpDfOGxxZM52eoIsqKtjrEKk9oLgGdrGpEF2l915RmaDsjTar4uNEWcN6t0zhYp--AA-hS3OQ"><div class="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-950/60 to-slate-900/20"></div><div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-slate-950/20"></div></div><div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-28 w-full"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center"><div class="lg:col-span-8 space-y-8"><div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-slate-200"><span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-ping"></span><span class="text-xs font-semibold tracking-wide uppercase">Cabinet Partenaire Agréé CMCS SARL • Cameroun &amp; CEMAC</span></div><h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.15] text-white">Bâtissons ensemble des organisations <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-400">plus sûres</span>, durables &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-200">hautement performantes</span>.</h1><p class="text-lg lg:text-xl text-slate-100 font-normal leading-relaxed max-w-2xl">Leader en audit réglementaire, formation certifiante et conseil stratégique QHSE. Nous transformons vos obligations de conformité en véritables leviers de compétitivité industrielle et humaine.</p><div class="flex flex-wrap items-center gap-4 pt-2"><a class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-secondary-container hover:bg-secondary text-white font-semibold text-base shadow-xl shadow-orange-500/25 transition-all transform hover:-translate-y-0.5" href="#diagnostic"><span class="material-symbols-outlined text-[20px]">assignment_turned_in</span><span class="">Demander un diagnostic gratuit</span></a><a class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white backdrop-blur-md border border-white/20 font-semibold text-base transition-all" href="#services"><span class="material-symbols-outlined text-[20px]">explore</span><span class="">Nos Pôles de Services</span></a></div><div class="pt-6 border-t border-white/10 flex flex-wrap items-center gap-3"><span class="text-xs font-medium text-slate-300 uppercase tracking-wider mr-2">Référentiels clés :</span><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs text-slate-100 font-medium"><span class="material-symbols-outlined text-amber-400 text-[16px]">verified</span>ISO 9001 (Qualité)</div><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs text-slate-100 font-medium"><span class="material-symbols-outlined text-emerald-400 text-[16px]">eco</span>ISO 14001 (Environnement)</div><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs text-slate-100 font-medium"><span class="material-symbols-outlined text-orange-400 text-[16px]">security</span>ISO 45001 (Santé &amp; Sécurité)</div><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs text-slate-100 font-medium"><span class="material-symbols-outlined text-sky-400 text-[16px]">restaurant</span>ISO 22000 &amp; HACCP</div></div></div><div class="lg:col-span-4 hidden lg:block"><div class="rounded-3xl bg-slate-900/80 backdrop-blur-xl border border-white/15 p-8 shadow-2xl relative overflow-hidden group"><div class="absolute -right-8 -top-8 w-32 h-32 bg-orange-500/10 rounded-full blur-2xl"></div><div class="w-14 h-14 rounded-2xl bg-secondary-container/20 border border-secondary-container/30 flex items-center justify-center text-secondary-container mb-6"><span class="material-symbols-outlined text-3xl">verified_user</span></div><span class="text-xs uppercase tracking-widest text-orange-400 font-bold">Expertise Terrain Agréée</span><h3 class="font-display text-2xl font-bold text-white mt-1 mb-3">Conformité Règlements CEMAC &amp; Normes Nationales</h3><p class="text-slate-300 text-sm leading-relaxed mb-6">Audits et diagnostics rigoureux alignés avec les directives MINMIDT, MINSANTE, MINEPDED et les référentiels internationaux de certification.</p><div class="space-y-3 pt-4 border-t border-white/10 text-sm"><div class="flex items-center gap-3 text-slate-200"><span class="material-symbols-outlined text-emerald-400 text-[18px]">check_circle</span><span class="">Plus de 150 entreprises auditées</span></div><div class="flex items-center gap-3 text-slate-200"><span class="material-symbols-outlined text-emerald-400 text-[18px]">check_circle</span><span class="">Objectif Zéro accident du travail</span></div><div class="flex items-center gap-3 text-slate-200"><span class="material-symbols-outlined text-emerald-400 text-[18px]">check_circle</span><span class="">Assistance juridique &amp; technique permanente</span></div></div></div></div></div></div></section>
+<!-- METRIQUES & STATS (BANDEAU FLOTTANT ÉPURÉ & AÉRÉ) -->
+<section class="relative z-20 -mt-10 max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 bg-white rounded-3xl p-8 lg:p-10 shadow-xl shadow-slate-900/5 border border-slate-200/80">
+<div class="flex flex-col items-center md:items-start p-2">
+<span class="font-display font-extrabold text-4xl lg:text-5xl text-slate-900 tracking-tight">+150</span>
+<span class="text-sm font-bold text-slate-800 mt-2">Entreprises Auditées</span>
+<p class="text-xs text-slate-500 mt-0.5 text-center md:text-left">PME, usines &amp; multinationales CEMAC</p>
+</div>
+<div class="flex flex-col items-center md:items-start p-2 border-l border-slate-100">
+<span class="font-display font-extrabold text-4xl lg:text-5xl text-emerald-600 tracking-tight">100%</span>
+<span class="text-sm font-bold text-slate-800 mt-2">Conformité Garantie</span>
+<p class="text-xs text-slate-500 mt-0.5 text-center md:text-left">Référentiels nationaux et mondiaux</p>
+</div>
+<div class="flex flex-col items-center md:items-start p-2 border-l border-slate-100">
+<div class="flex items-baseline gap-1">
+<span class="font-display font-extrabold text-4xl lg:text-5xl text-secondary-container tracking-tight">0</span>
+<span class="text-base font-bold text-secondary-container">sinistre</span>
+</div>
+<span class="text-sm font-bold text-slate-800 mt-2">Objectif Zéro Risque</span>
+<p class="text-xs text-slate-500 mt-0.5 text-center md:text-left">Protection et préservation humaine</p>
+</div>
+<div class="flex flex-col items-center md:items-start p-2 border-l border-slate-100">
+<span class="font-display font-extrabold text-4xl lg:text-5xl text-blue-600 tracking-tight">98%</span>
+<span class="text-sm font-bold text-slate-800 mt-2">Satisfaction Client</span>
+<p class="text-xs text-slate-500 mt-0.5 text-center md:text-left">Suivi pluriannuel &amp; partenariats durables</p>
+</div>
+</div>
+</section>
+<!-- 2. SECTION QUI SOMMES-NOUS (AÉRÉE, MODERNE & VISUELLE) -->
+<section class="py-24 lg:py-32 bg-white" id="qui-sommes-nous">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-20 items-center">
+<!-- Image de présentation avec carte portrait officielle -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl bg-slate-100 border border-slate-200">
+<img alt="Direction Opérationnelle AVOCET QHSE Consulting" class="w-full h-[480px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB871rQn_8J6B20r-sjKqjwFUb4R4ecCZDTRXP_OZ8p1wyV6olwCJ097JViM3kmHSQnGVZ0hy112zreRfOTX1HYbMWIL-qr3FDf6FiG6R_wsGz3n3-476gaVymJeHkJrYD9XjYzidYcJ89e73BijxS3to3gpKkRuOGzuZ4lEAMrBMx1Afb4uNs_QInjwOmYBtRWNxZBjI8vIADlCp2FiGNpPsRB3wFyHwZ40bCNjIcQzUhPisLW6BjSWA">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+<!-- Badge portrait du Directeur -->
+<div class="absolute bottom-6 left-6 right-6 p-5 rounded-2xl bg-white/95 backdrop-blur-md shadow-xl border border-white/50 text-slate-900">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-2xl">badge</span>
+</div>
+<div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-secondary-container">Consultant Principal</span>
+<h4 class="font-display text-base font-bold text-slate-900 leading-tight">Njoya Nsangou Amed Moustapha</h4>
+<p class="text-xs text-slate-500">Ingénieur Qualité, Sécurité &amp; Risques Industriels</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Étiquette Partenariat CMCS SARL -->
+<div class="mt-6 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">handshake</span>
+</div>
+<div>
+<h5 class="text-sm font-bold text-slate-900">Affiliation &amp; Agrément CMCS SARL</h5>
+<p class="text-xs text-slate-500">Cadre institutionnel et garantie technique nationale</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">Agréé</span>
+</div>
+</div>
+<!-- Descriptif & Valeurs avec grande respiration -->
+<div class="lg:col-span-7 space-y-8">
+<div class="space-y-3">
+<div class="inline-flex items-center gap-2">
+<span class="w-7 h-1 bg-secondary-container rounded-full"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary-container">Présentation Institutionnelle</span>
+</div>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+                Accompagner les entreprises vers l'excellence QHSE et la performance pérenne.
+              </h2>
+</div>
+<p class="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+<strong>AVOCET QHSE CONSULTING</strong> est un cabinet d’ingénierie, d'audit technique et de formation intervenant au Cameroun et dans toute la zone CEMAC. Aux côtés des directeurs d’usines, responsables de plateformes logistiques et décideurs publics, nous bâtissons des systèmes de management performants qui protègent les femmes, les hommes et l’environnement tout en stimulant la productivité.
+            </p>
+<!-- Grille des 6 Valeurs Aérées -->
+<div class="pt-4">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-5">Nos 6 Principes Fondamentaux</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">verified_user</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Intégrité</h4>
+<p class="text-xs text-slate-500 mt-1">Transparence totale et déontologie dans nos audits.</p>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">engineering</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Professionnalisme</h4>
+<p class="text-xs text-slate-500 mt-1">Auditeurs certifiés et rigueur méthodologique.</p>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">local_fire_department</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Engagement</h4>
+<p class="text-xs text-slate-500 mt-1">Volonté absolue d'éradiquer les accidents.</p>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">lightbulb</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Innovation</h4>
+<p class="text-xs text-slate-500 mt-1">Digitalisation des outils et indicateurs QHSE.</p>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">groups</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Esprit d'équipe</h4>
+<p class="text-xs text-slate-500 mt-1">Co-construction avec vos équipes de terrain.</p>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-slate-200 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary-container text-2xl mb-2">trending_up</span>
+<h4 class="font-display text-sm font-bold text-slate-900">Performance</h4>
+<p class="text-xs text-slate-500 mt-1">Gains de productivité et rentabilité durable.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. LES 4 PILIERS QHSE (CARTES AÉRÉES, DISTINCTES ET COLORÉES) -->
+<section class="py-24 lg:py-32 bg-slate-50 border-y border-slate-200/80" id="nos-domaines-qhse">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<!-- En-tête de section centré et spacieux -->
+<div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wider">
+            Notre Cœur d'Expertise
+          </div>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+            Une Maîtrise Complète des 4 Piliers QHSE
+          </h2>
+<p class="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+            De la gouvernance qualité à la préservation environnementale, nos démarches systémiques garantissent une mise à niveau fluide et certifiée de vos installations.
+          </p>
+</div>
+<!-- Grille 4 Piliers avec cartes spacieuses -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Pilier 1 : QUALITÉ -->
+<div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center font-display font-bold text-xl">
+                  01
+                </span>
+<span class="material-symbols-outlined text-blue-600 text-3xl">verified</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-slate-900 mb-2">QUALITÉ</h3>
+<p class="text-xs text-blue-600 font-semibold mb-6">Des procédés irréprochables qui inspirent confiance</p>
+<ul class="space-y-3 text-sm text-slate-600">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Mise en œuvre SMQ (ISO 9001, ISO 22000)</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Maîtrise HACCP denrées alimentaires</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Gestion des réclamations &amp; traçabilité</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Optimisation continue des rendements</span>
+</li>
+</ul>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Cible : ISO 9001 • ISO 22000</span>
+</div>
+</div>
+<!-- Pilier 2 : HYGIÈNE -->
+<div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-display font-bold text-xl">
+                  02
+                </span>
+<span class="material-symbols-outlined text-emerald-600 text-3xl">clean_hands</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-slate-900 mb-2">HYGIÈNE</h3>
+<p class="text-xs text-emerald-600 font-semibold mb-6">Des environnements sains pour le personnel et le public</p>
+<ul class="space-y-3 text-sm text-slate-600">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Bonnes Pratiques d'Hygiène (BPH / BPF)</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Plans de nettoyage &amp; désinfection validés</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Hygiène corporelle &amp; vestiaire d'usine</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Prévention des contaminations croisées</span>
+</li>
+</ul>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Agroalimentaire • Santé • Restauration</span>
+</div>
+</div>
+<!-- Pilier 3 : SST / SÉCURITÉ -->
+<div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="w-12 h-12 rounded-2xl bg-orange-50 text-secondary-container flex items-center justify-center font-display font-bold text-xl">
+                  03
+                </span>
+<span class="material-symbols-outlined text-secondary-container text-3xl">shield</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-slate-900 mb-2">SST &amp; SÉCURITÉ</h3>
+<p class="text-xs text-secondary-container font-semibold mb-6">Zéro incident grave, zéro perte humaine</p>
+<ul class="space-y-3 text-sm text-slate-600">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Évaluation des risques professionnels (DUER)</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Plans d'urgence &amp; prévention incendie</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Formation Sauveteur Secouriste (SST)</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Conformité EPI &amp; balisage d'ateliers</span>
+</li>
+</ul>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Cible : ISO 45001:2018</span>
+</div>
+</div>
+<!-- Pilier 4 : ENVIRONNEMENT -->
+<div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center font-display font-bold text-xl">
+                  04
+                </span>
+<span class="material-symbols-outlined text-teal-600 text-3xl">eco</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-slate-900 mb-2">ENVIRONNEMENT</h3>
+<p class="text-xs text-teal-600 font-semibold mb-6">Préserver aujourd'hui pour un avenir industriel pérenne</p>
+<ul class="space-y-3 text-sm text-slate-600">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Gestion rationnelle des déchets &amp; effluents</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Études d'impact environnemental (EIES)</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Efficacité énergétique &amp; bilan carbone</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-emerald-500 text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Prévention des pollutions accidentelles</span>
+</li>
+</ul>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Cible : ISO 14001:2015</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PÔLES DE SERVICES (GRILLE 3 COLONNES AÉRÉE AVEC COINS DOUX & DESIGN CONSULTATIF) -->
+<section class="py-24 lg:py-32 bg-white" id="services">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl space-y-3">
+<div class="inline-flex items-center gap-2">
+<span class="w-7 h-1 bg-secondary-container rounded-full"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary-container">Catalogue des Prestations</span>
+</div>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+              Nos 6 Pôles de Services Spécialisés
+            </h2>
+</div>
+<p class="text-slate-600 text-sm sm:text-base max-w-md leading-relaxed font-normal">
+            Des interventions calibrées sur-mesure, de la mission ponctuelle d'audit à l'externalisation complète de la fonction QHSE.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Pôle 1 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">fact_check</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Audit QHSE &amp; Diagnostics</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Évaluation complète de vos systèmes opérationnels pour identifier les non-conformités, prioriser les actions correctives et préparer sereinement les certifications.
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Audits à blanc de pré-certification ISO
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Audits de conformité légale et réglementaire
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Audits tierce-partie de sous-traitants &amp; fournisseurs
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Demander un audit préalable</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pôle 2 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-orange-100 text-secondary-container flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Conseil &amp; Accompagnement SMI</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Déploiement sur-mesure de Systèmes de Management Intégrés. Nos consultants seniors s'immergent dans votre organisation pour orchestrer la démarche qualité.
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Accompagnement à la certification ISO 9001, 14001, 45001
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Externalisation de la direction ou fonction QHSE
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Pilotage des comités de direction et revues périodiques
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Consulter nos ingénieurs</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pôle 3 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Formations Certifiantes</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Sessions intra et inter-entreprises orientées cas réels pour inculquer des réflexes durables de sécurité et de conformité opérationnelle.
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Sauveteur Secouriste du Travail (SST) &amp; Premiers secours
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Manipulation des extincteurs &amp; Évacuation incendie
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Bonnes Pratiques d'Hygiène &amp; Méthode HACCP
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Voir le calendrier des sessions</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pôle 4 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">warning</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Analyse &amp; Maîtrise des Risques</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Identification exhaustive et hiérarchisation des risques professionnels, chimiques, ergonomiques et environnementaux avec plans de prévention.
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Cartographie des risques industriels &amp; DUER
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Plans d'Opération Interne (POI) &amp; Plans d'Urgence
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Analyse des incidents &amp; méthode de l'arbre des causes
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Évaluer vos risques</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pôle 5 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">folder_copy</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Gestion Documentaire QHSE</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Conception, structuration et numérisation intégrale de l'arborescence documentaire de votre société en parfaite harmonie avec les normes requises.
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Manuels Qualité, Sécurité &amp; Politiques de Direction
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Procédures opérationnelles, modes opératoires &amp; consignes
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Formulaires de suivi &amp; tableaux de bord numériques
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Structurer vos documents</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pôle 6 -->
+<div class="p-8 rounded-3xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:border-slate-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">gavel</span>
+</div>
+<h3 class="font-display font-bold text-xl text-slate-900 mb-3">Veille Réglementaire &amp; Juridique</h3>
+<p class="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                Suivi continu et décryptage des lois et arrêtés camerounais et internationaux (Code du Travail, MINMIDT, MINSANTE, MINEPDED).
+              </p>
+<ul class="space-y-2.5 text-xs text-slate-700 font-medium">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Registres personnalisés des exigences applicables
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Bulletins de synthèse trimestriels sur le droit du travail
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                  Accompagnement lors des inspections du travail
+                </li>
+</ul>
+</div>
+<div class="mt-8 pt-5 border-t border-slate-200/60">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-slate-900 group-hover:text-secondary-container transition-colors" href="#diagnostic">
+<span class="">Sécuriser votre conformité</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. NOTRE MÉTHODOLOGIE EN 5 ÉTAPES STRUCTURÉES (DESIGN HORIZONTAL FLUIDE ET CLAIR) -->
+<section class="py-24 lg:py-32 bg-slate-50 border-t border-slate-200/80" id="methodologie">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wider">
+            Approche Pas-à-Pas
+          </div>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+            Notre Méthode d'Accompagnement en 5 Étapes
+          </h2>
+<p class="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+            Un processus éprouvé qui garantit des résultats mesurables sans perturber vos cadences de production quotidiennes.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+<!-- Étape 1 -->
+<div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-display font-extrabold text-3xl text-secondary-container">01</span>
+<span class="material-symbols-outlined text-slate-400">troubleshoot</span>
+</div>
+<h4 class="font-display font-bold text-base text-slate-900 mb-2">Diagnostic Approfondi</h4>
+<p class="text-xs text-slate-500 leading-relaxed">
+                Analyse documentaire préalable et visite technique minutieuse de vos installations de travail.
+              </p>
+</div>
+<div class="mt-6 pt-3 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-700">Livrable : Rapport d'écarts</span>
+</div>
+</div>
+<!-- Étape 2 -->
+<div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-display font-extrabold text-3xl text-secondary-container">02</span>
+<span class="material-symbols-outlined text-slate-400">edit_calendar</span>
+</div>
+<h4 class="font-display font-bold text-base text-slate-900 mb-2">Plan Stratégique</h4>
+<p class="text-xs text-slate-500 leading-relaxed">
+                Planification des jalons clés, allocation des ressources et fixation des objectifs chiffrés.
+              </p>
+</div>
+<div class="mt-6 pt-3 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-700">Livrable : Matrice RACI</span>
+</div>
+</div>
+<!-- Étape 3 -->
+<div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-display font-extrabold text-3xl text-secondary-container">03</span>
+<span class="material-symbols-outlined text-slate-400">settings_suggest</span>
+</div>
+<h4 class="font-display font-bold text-base text-slate-900 mb-2">Déploiement Terrain</h4>
+<p class="text-xs text-slate-500 leading-relaxed">
+                Rédaction des procédures, formation des équipes et mise en œuvre des consignes de sécurité.
+              </p>
+</div>
+<div class="mt-6 pt-3 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-700">Livrable : Procédures &amp; Ateliers</span>
+</div>
+</div>
+<!-- Étape 4 -->
+<div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-display font-extrabold text-3xl text-secondary-container">04</span>
+<span class="material-symbols-outlined text-slate-400">monitoring</span>
+</div>
+<h4 class="font-display font-bold text-base text-slate-900 mb-2">Suivi &amp; Audits Blancs</h4>
+<p class="text-xs text-slate-500 leading-relaxed">
+                Mesure continue des indicateurs (KPIs), tests réels de crise et audits blancs de vérification.
+              </p>
+</div>
+<div class="mt-6 pt-3 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-700">Livrable : Tableau de bord</span>
+</div>
+</div>
+<!-- Étape 5 -->
+<div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-display font-extrabold text-3xl text-secondary-container">05</span>
+<span class="material-symbols-outlined text-slate-400">published_with_changes</span>
+</div>
+<h4 class="font-display font-bold text-base text-slate-900 mb-2">Amélioration Continue</h4>
+<p class="text-xs text-slate-500 leading-relaxed">
+                Revues de direction, pérennisation de la certification et adaptation aux évolutions légales.
+              </p>
+</div>
+<div class="mt-6 pt-3 border-t border-slate-100">
+<span class="text-[11px] font-bold text-slate-700">Livrable : Revue de Direction</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SECTEURS D'INTERVENTION (CLARTÉ & SOUFFLE VISUEL) -->
+<section class="py-24 lg:py-32 bg-white" id="secteurs">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+<div class="inline-flex items-center gap-2">
+<span class="w-7 h-1 bg-secondary-container rounded-full"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary-container">Champs d'Action</span>
+</div>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+            Une Pratique Ancrée dans les Secteurs Stratégiques
+          </h2>
+<p class="text-slate-600 text-sm sm:text-base font-normal">
+            Nos grilles d'audit et référentiels s'adaptent scrupuleusement aux impératifs propres à chaque industrie.
+          </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4">
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-orange-50/50 hover:border-orange-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-orange-100 text-secondary-container flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">nutrition</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">Agroalimentaire</h4>
+<p class="text-[11px] text-slate-500 mt-1">HACCP &amp; ISO 22000</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-blue-50/50 hover:border-blue-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">precision_manufacturing</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">Industrie &amp; Usines</h4>
+<p class="text-[11px] text-slate-500 mt-1">ICPE &amp; SST</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-amber-50/50 hover:border-amber-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">construction</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">BTP &amp; Chantiers</h4>
+<p class="text-[11px] text-slate-500 mt-1">PPSPS &amp; Sécurité</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-emerald-50/50 hover:border-emerald-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">local_hospital</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">Santé &amp; Cliniques</h4>
+<p class="text-[11px] text-slate-500 mt-1">Déchets DASRI</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-rose-50/50 hover:border-rose-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">hotel</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">Hôtellerie</h4>
+<p class="text-[11px] text-slate-500 mt-1">Hygiène BPH</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-cyan-50/50 hover:border-cyan-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">local_shipping</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">Transport &amp; Fret</h4>
+<p class="text-[11px] text-slate-500 mt-1">Gestion Flottes</p>
+</div>
+<div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 text-center flex flex-col items-center hover:bg-purple-50/50 hover:border-purple-200 transition-all">
+<div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-2xl">account_balance</span>
+</div>
+<h4 class="font-display text-xs font-bold text-slate-900">ONG &amp; État</h4>
+<p class="text-[11px] text-slate-500 mt-1">Conformité RSE</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. POURQUOI NOUS CHOISIR & INDICATEURS D'IMPACT (AÉRÉ & STRUCTURÉ) -->
+<section class="py-24 lg:py-32 bg-slate-50 border-t border-slate-200/80">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-20 items-center">
+<!-- Colonne Arguments -->
+<div class="lg:col-span-6 space-y-8">
+<div class="space-y-3">
+<div class="inline-flex items-center gap-2">
+<span class="w-7 h-1 bg-secondary-container rounded-full"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary-container">Facteurs Différenciateurs</span>
+</div>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+                Pourquoi Choisir AVOCET QHSE Consulting ?
+              </h2>
+</div>
+<p class="text-slate-600 text-base leading-relaxed font-normal">
+              Nous combinons les exigences méthodologiques des standards internationaux à une compréhension intime des contextes d'exploitation en Afrique Centrale.
+            </p>
+<div class="space-y-4 pt-2">
+<div class="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-orange-100 text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">psychology</span>
+</div>
+<div>
+<h4 class="font-display text-base font-bold text-slate-900">Auditeurs Seniors de Terrain</h4>
+<p class="text-xs text-slate-500 mt-1 leading-relaxed">Plus de 10 ans de pratique dans des usines et sites logistiques à hauts risques.</p>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">tune</span>
+</div>
+<div>
+<h4 class="font-display text-base font-bold text-slate-900">Approche Pragmatique &amp; Rentable</h4>
+<p class="text-xs text-slate-500 mt-1 leading-relaxed">Des recommandations directement exploitables sans freiner votre rythme opérationnel.</p>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">devices</span>
+</div>
+<div>
+<h4 class="font-display text-base font-bold text-slate-900">Digitalisation des Outils &amp; Tableaux de Bord</h4>
+<p class="text-xs text-slate-500 mt-1 leading-relaxed">Suivi en direct des actions correctives, non-conformités et registres obligatoires.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Colonne Impact Chiffré -->
+<div class="lg:col-span-6">
+<div class="p-8 lg:p-10 rounded-3xl bg-white border border-slate-200/90 shadow-xl shadow-slate-900/5 space-y-8">
+<div class="flex items-center justify-between pb-4 border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-3xl">query_stats</span>
+<div>
+<h3 class="font-display font-bold text-xl text-slate-900">Impact Direct Constaté</h3>
+<p class="text-xs text-slate-500">Moyenne observée chez nos partenaires suivis</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">Audit Pluriannuel</span>
+</div>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-semibold text-slate-800">Baisse des accidents du travail (SST)</span>
+<span class="text-sm font-bold text-secondary-container">-65%</span>
+</div>
+<div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full" style="width: 65%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-semibold text-slate-800">Taux de réussite aux certifications ISO</span>
+<span class="text-sm font-bold text-emerald-600">100%</span>
+</div>
+<div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-emerald-600 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-semibold text-slate-800">Résorption des non-conformités légales</span>
+<span class="text-sm font-bold text-blue-600">-80%</span>
+</div>
+<div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-blue-600 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-semibold text-slate-800">Économie sur la valorisation des déchets</span>
+<span class="text-sm font-bold text-teal-600">-42%</span>
+</div>
+<div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-teal-600 rounded-full" style="width: 42%"></div>
+</div>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-slate-700">
+<p class="text-xs italic leading-relaxed">
+                  « La sécurité industrielle et le management de la qualité ne sont pas de simples contraintes administratives, ils constituent l’assurance-vie et le moteur de compétitivité de toute entreprise d'avenir. »
+                </p>
+<div class="mt-3 flex items-center justify-between">
+<span class="text-xs font-bold text-slate-900">Njoya Nsangou Amed Moustapha</span>
+<span class="text-[11px] text-slate-500 font-medium">Consultant Principal AVOCET</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FORMULAIRE DE DIAGNOSTIC AVEC FOND IMMERSIF (IMAGE ARCHITECTURALE & OVERLAY SOMBRE) -->
+<section class="relative py-24 lg:py-32 bg-slate-950 text-white overflow-hidden" id="diagnostic">
+<!-- Arrière-plan architectural avec dégradé sombre et élégant -->
+<div class="absolute inset-0 z-0">
+<img alt="Architectural engineering background" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOcZkjSaRQuT8uy56o3BKb4Y51V1NVV-36E8xexLBNj-KxuJP3Z2POmCLghLoz4l3uXyILwiNyPRKbGM7jdE-hBqlwpJXSeOrBWXrSsrtIQGiUEX2dTLA8OBn7JEZyHr4SPTm6oj0kZr9RrZbi725YSoHxsRQxFx58T_sMoOnDJveZN6eOj0pwbu1DHCrKnelNMyj70eI148ptjUB1vApdUgid_9q2ccYYGfi5HpS-EA5nMIoh6WTHrg">
+<div class="absolute inset-0 bg-slate-950/80 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Colonne Coordonnées Officielles & Contact -->
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-3">
+<span class="px-3.5 py-1.5 rounded-full bg-secondary-container text-white text-xs font-bold uppercase tracking-wider inline-block">
+                Consultation Gratuite &amp; Sans Engagement
+              </span>
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight">
+                Préparez Votre Entreprise aux Normes de Demain
+              </h2>
+<p class="text-slate-300 text-base leading-relaxed font-normal">
+                Complétez notre formulaire d'évaluation technique. Nos consultants certifiés prendront attache avec votre direction sous 24h ouvrées.
+              </p>
+</div>
+<!-- Coordonnées Claires -->
+<div class="p-8 rounded-3xl bg-white/5 backdrop-blur-md border border-white/10 space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Siège Opérationnel</h4>
+<p class="text-sm font-semibold text-white mt-0.5">Quartier Bastos, Rue 1980, Yaoundé — Cameroun</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">call</span>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Lignes Directes d'Assistance</h4>
+<p class="text-sm font-semibold text-white mt-0.5">+237 696 559 029 / +237 688 597 960</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Courriel Professionnel</h4>
+<p class="text-sm font-semibold text-white mt-0.5">njoyaahmed272@gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">verified</span>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Cadre Juridique</h4>
+<p class="text-sm font-semibold text-white mt-0.5">Affilié sous agrément de CMCS SARL</p>
+</div>
+</div>
+</div>
+<!-- Bouton WhatsApp Direct -->
+<div class="p-6 rounded-2xl bg-emerald-950/60 border border-emerald-500/30 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">chat</span>
+</div>
+<div>
+<h5 class="text-sm font-bold text-white">Échange Direct WhatsApp</h5>
+<p class="text-xs text-slate-300">Réponse rapide de nos ingénieurs</p>
+</div>
+</div>
+<a class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors" href="https://wa.me/237696559029" rel="noopener noreferrer" target="_blank">
+                Discuter
+              </a>
+</div>
+</div>
+<!-- Formulaire Invité & Aéré -->
+<div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-12 text-slate-900 shadow-2xl">
+<div class="mb-8 space-y-2">
+<h3 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">Demandez Votre Diagnostic Gratuit</h3>
+<p class="text-slate-500 text-sm">Recevez une pré-évaluation personnalisée sous 24 heures sans engagement.</p>
+</div>
+<form class="space-y-6" id="contactForm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="nom">Nom &amp; Prénom *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="nom" placeholder="ex: Jean-Paul Mvondo" required="" type="text">
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="entreprise">Entreprise / Organisme *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="entreprise" placeholder="ex: Groupe Industriel Camerounais" required="" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="telephone">Téléphone (WhatsApp actif) *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="telephone" placeholder="+237 6xx xxx xxx" required="" type="tel">
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="email">Adresse Email Pro *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="email" placeholder="directeur@societe.cm" required="" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="secteur">Secteur d'activité</label>
+<select class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="secteur">
+<option value="agro">Agroalimentaire &amp; Boissons</option>
+<option value="btp">BTP &amp; Travaux Publics</option>
+<option value="industrie">Industrie Lourde &amp; Manufacturière</option>
+<option value="sante">Santé, Pharmacie &amp; Cliniques</option>
+<option value="hotellerie">Hôtellerie &amp; Restauration</option>
+<option value="transport">Transport, Logistique &amp; Fret</option>
+<option value="autre">Autre secteur professionnel</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="besoin">Nature du besoin *</label>
+<select class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="besoin" required="">
+<option value="diagnostic">Diagnostic QHSE Préalable Gratuit</option>
+<option value="certification">Accompagnement Certification ISO</option>
+<option value="formation">Session de Formation Certifiante</option>
+<option value="conformite">Audit de Conformité Réglementaire</option>
+<option value="risques">Document Unique &amp; Plan d'Urgence</option>
+<option value="autre">Autre accompagnement sur-mesure</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-700" for="message">Description de votre besoin</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition-all outline-none" id="message" placeholder="Précisez la localisation de vos sites, le nombre de collaborateurs ou vos objectifs prioritaires..." rows="3"></textarea>
+</div>
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded text-orange-600 focus:ring-orange-500 border-slate-300" id="consent" required="" type="checkbox">
+<label class="text-xs text-slate-600" for="consent">J'accepte d'être contacté par l'équipe d'ingénieurs d'AVOCET QHSE Consulting.</label>
+</div>
+<button class="w-full py-4 rounded-xl bg-secondary-container hover:bg-secondary text-white font-bold text-base shadow-xl shadow-orange-500/25 transition-all flex items-center justify-center gap-2 transform hover:-translate-y-0.5" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span class="">Envoyer ma Demande de Diagnostic</span>
+</button>
+<div class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium text-center" id="formSuccess">
+                Merci ! Votre demande a bien été transmise à notre équipe technique. Un auditeur vous contactera sous 24h.
+              </div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- PIED DE PAGE CORPORATE & HAUT DE GAMME -->
+<footer class="bg-slate-950 text-slate-400 pt-20 pb-12 border-t border-slate-900">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16 border-b border-slate-900">
+<!-- Colonne 1 : Présentation Cabinet -->
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<span class="font-display font-extrabold text-2xl tracking-tight text-white">AVOCET</span>
+<span class="px-2 py-0.5 bg-secondary-container text-white text-[10px] font-bold uppercase rounded">QHSE</span>
+</div>
+<p class="text-xs leading-relaxed text-slate-400 font-normal">
+            Cabinet d'ingénierie, d'audit technique, de formation certifiante et de conseil stratégique en Qualité, Hygiène, Sécurité et Environnement. Opérant sous la tutelle et le partenariat d'ingénierie de <strong>CMCS SARL</strong> en Afrique Centrale.
+          </p>
+<div class="pt-2 text-xs">
+<span class="text-slate-200 font-semibold block">Siège :</span>
+<span class="text-slate-400">Quartier Bastos, Yaoundé — République du Cameroun</span>
+</div>
+</div>
+<!-- Colonne 2 : Référentiels ISO -->
+<div class="space-y-3">
+<h4 class="font-display text-sm font-bold text-white uppercase tracking-wider border-l-2 border-secondary-container pl-2.5">
+            Normes &amp; Certifications
+          </h4>
+<ul class="space-y-2 text-xs">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-amber-400">verified</span>
+<span class="">ISO 9001:2015 (Système Qualité)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-emerald-400">eco</span>
+<span class="">ISO 14001:2015 (Environnement)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-orange-400">shield</span>
+<span class="">ISO 45001:2018 (Santé &amp; Sécurité)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-sky-400">restaurant</span>
+<span class="">ISO 22000 &amp; HACCP (Agroalimentaire)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-slate-400">gavel</span>
+<span class="">Règlements CEMAC &amp; Droit Camerounais</span>
+</li>
+</ul>
+</div>
+<!-- Colonne 3 : Prestations Directes -->
+<div class="space-y-3">
+<h4 class="font-display text-sm font-bold text-white uppercase tracking-wider border-l-2 border-secondary-container pl-2.5">
+            Services Spécialisés
+          </h4>
+<ul class="space-y-2 text-xs">
+<li class=""><a class="hover:text-white transition-colors" href="#services">Audits de conformité réglementaire</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#services">Accompagnement à la certification</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#services">Formations Sauveteur Secouriste (SST)</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#services">Études d'impact environnemental (EIES)</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#services">Plans d'Opération Interne &amp; Urgences</a></li>
+</ul>
+</div>
+<!-- Colonne 4 : Ligne Directe & Synthèse -->
+<div class="space-y-4">
+<h4 class="font-display text-sm font-bold text-white uppercase tracking-wider border-l-2 border-secondary-container pl-2.5">
+            Lignes d'Assistance
+          </h4>
+<p class="text-xs text-slate-400">Contactez directement notre secrétariat technique pour toute question ou demande de devis :</p>
+<div class="space-y-1 text-xs">
+<p class="text-white font-bold">+237 696 559 029</p>
+<p class="text-white font-bold">+237 688 597 960</p>
+<p class="text-secondary-container font-medium pt-1">njoyaahmed272@gmail.com</p>
+</div>
+</div>
+</div>
+<!-- Bas de Footer / Copyright -->
+<div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+<div class="">
+          © 2025 AVOCET QHSE Consulting. Tous droits réservés. Sous le couvert légal et technique de <strong>CMCS SARL</strong>.
+        </div>
+<div class="flex items-center gap-6">
+<a class="hover:text-slate-300 transition-colors" href="#">Mentions Légales</a>
+<a class="hover:text-slate-300 transition-colors" href="#">Politique de Confidentialité</a>
+<a class="hover:text-slate-300 transition-colors" href="#diagnostic">Demande d'Audit</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    (function() {
+      const form = document.getElementById('contactForm');
+      const successMsg = document.getElementById('formSuccess');
+      if (form && successMsg) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          successMsg.classList.remove('hidden');
+          form.reset();
+          setTimeout(function() {
+            successMsg.classList.add('hidden');
+          }, 6000);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
